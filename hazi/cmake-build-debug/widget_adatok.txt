@@ -1,0 +1,4 @@
+0. widget erteke: Int: 4 | String: 
+1. widget erteke: Int: -48 | String: 
+2. widget erteke: Int: 0 | String: bmw
+3. widget erteke: Int: 0 | String: C++

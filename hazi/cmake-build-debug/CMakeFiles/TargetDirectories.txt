@@ -1,0 +1,4 @@
+/Users/gergelybotond/Desktop/prog/hazi/cmake-build-debug/CMakeFiles/graphics.dir
+/Users/gergelybotond/Desktop/prog/hazi/cmake-build-debug/CMakeFiles/test_graphics.dir
+/Users/gergelybotond/Desktop/prog/hazi/cmake-build-debug/CMakeFiles/edit_cache.dir
+/Users/gergelybotond/Desktop/prog/hazi/cmake-build-debug/CMakeFiles/rebuild_cache.dir

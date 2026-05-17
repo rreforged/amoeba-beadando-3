@@ -1,0 +1,86 @@
+[
+{
+  "directory": "/Users/gergelybotond/Desktop/prog/hazi/cmake-build-debug",
+  "command": "/usr/bin/c++ -I/opt/homebrew/include -I/opt/homebrew/include/SDL2 -isystem /opt/homebrew/Cellar/sdl2/2.32.10/include/SDL2 -g -std=gnu++17 -arch arm64 -fcolor-diagnostics -o CMakeFiles/graphics.dir/graphics.cpp.o -c /Users/gergelybotond/Desktop/prog/hazi/graphics.cpp",
+  "file": "/Users/gergelybotond/Desktop/prog/hazi/graphics.cpp",
+  "output": "/Users/gergelybotond/Desktop/prog/hazi/cmake-build-debug/CMakeFiles/graphics.dir/graphics.cpp.o"
+},
+{
+  "directory": "/Users/gergelybotond/Desktop/prog/hazi/cmake-build-debug",
+  "command": "/usr/bin/c++ -I/opt/homebrew/include -I/opt/homebrew/include/SDL2 -isystem /opt/homebrew/Cellar/sdl2/2.32.10/include/SDL2 -g -std=gnu++17 -arch arm64 -fcolor-diagnostics -o CMakeFiles/graphics.dir/Widgets.cpp.o -c /Users/gergelybotond/Desktop/prog/hazi/Widgets.cpp",
+  "file": "/Users/gergelybotond/Desktop/prog/hazi/Widgets.cpp",
+  "output": "/Users/gergelybotond/Desktop/prog/hazi/cmake-build-debug/CMakeFiles/graphics.dir/Widgets.cpp.o"
+},
+{
+  "directory": "/Users/gergelybotond/Desktop/prog/hazi/cmake-build-debug",
+  "command": "/usr/bin/c++ -I/opt/homebrew/include -I/opt/homebrew/include/SDL2 -isystem /opt/homebrew/Cellar/sdl2/2.32.10/include/SDL2 -g -std=gnu++17 -arch arm64 -fcolor-diagnostics -o CMakeFiles/graphics.dir/TextEdit.cpp.o -c /Users/gergelybotond/Desktop/prog/hazi/TextEdit.cpp",
+  "file": "/Users/gergelybotond/Desktop/prog/hazi/TextEdit.cpp",
+  "output": "/Users/gergelybotond/Desktop/prog/hazi/cmake-build-debug/CMakeFiles/graphics.dir/TextEdit.cpp.o"
+},
+{
+  "directory": "/Users/gergelybotond/Desktop/prog/hazi/cmake-build-debug",
+  "command": "/usr/bin/c++ -I/opt/homebrew/include -I/opt/homebrew/include/SDL2 -isystem /opt/homebrew/Cellar/sdl2/2.32.10/include/SDL2 -g -std=gnu++17 -arch arm64 -fcolor-diagnostics -o CMakeFiles/graphics.dir/Application.cpp.o -c /Users/gergelybotond/Desktop/prog/hazi/Application.cpp",
+  "file": "/Users/gergelybotond/Desktop/prog/hazi/Application.cpp",
+  "output": "/Users/gergelybotond/Desktop/prog/hazi/cmake-build-debug/CMakeFiles/graphics.dir/Application.cpp.o"
+},
+{
+  "directory": "/Users/gergelybotond/Desktop/prog/hazi/cmake-build-debug",
+  "command": "/usr/bin/c++ -I/opt/homebrew/include -I/opt/homebrew/include/SDL2 -isystem /opt/homebrew/Cellar/sdl2/2.32.10/include/SDL2 -g -std=gnu++17 -arch arm64 -fcolor-diagnostics -o CMakeFiles/graphics.dir/examplecheckbox.cpp.o -c /Users/gergelybotond/Desktop/prog/hazi/examplecheckbox.cpp",
+  "file": "/Users/gergelybotond/Desktop/prog/hazi/examplecheckbox.cpp",
+  "output": "/Users/gergelybotond/Desktop/prog/hazi/cmake-build-debug/CMakeFiles/graphics.dir/examplecheckbox.cpp.o"
+},
+{
+  "directory": "/Users/gergelybotond/Desktop/prog/hazi/cmake-build-debug",
+  "command": "/usr/bin/c++ -I/opt/homebrew/include -I/opt/homebrew/include/SDL2 -isystem /opt/homebrew/Cellar/sdl2/2.32.10/include/SDL2 -g -std=gnu++17 -arch arm64 -fcolor-diagnostics -o CMakeFiles/graphics.dir/JatekMester.cpp.o -c /Users/gergelybotond/Desktop/prog/hazi/JatekMester.cpp",
+  "file": "/Users/gergelybotond/Desktop/prog/hazi/JatekMester.cpp",
+  "output": "/Users/gergelybotond/Desktop/prog/hazi/cmake-build-debug/CMakeFiles/graphics.dir/JatekMester.cpp.o"
+},
+{
+  "directory": "/Users/gergelybotond/Desktop/prog/hazi/cmake-build-debug",
+  "command": "/usr/bin/c++ -I/opt/homebrew/include -I/opt/homebrew/include/SDL2 -isystem /opt/homebrew/Cellar/sdl2/2.32.10/include/SDL2 -g -std=gnu++17 -arch arm64 -fcolor-diagnostics -o CMakeFiles/graphics.dir/AmoebaWidget.cpp.o -c /Users/gergelybotond/Desktop/prog/hazi/AmoebaWidget.cpp",
+  "file": "/Users/gergelybotond/Desktop/prog/hazi/AmoebaWidget.cpp",
+  "output": "/Users/gergelybotond/Desktop/prog/hazi/cmake-build-debug/CMakeFiles/graphics.dir/AmoebaWidget.cpp.o"
+},
+{
+  "directory": "/Users/gergelybotond/Desktop/prog/hazi/cmake-build-debug",
+  "command": "/usr/bin/c++ -I/opt/homebrew/include -I/opt/homebrew/include/SDL2 -isystem /opt/homebrew/Cellar/sdl2/2.32.10/include/SDL2 -g -std=gnu++17 -arch arm64 -fcolor-diagnostics -o CMakeFiles/graphics.dir/App.cpp.o -c /Users/gergelybotond/Desktop/prog/hazi/App.cpp",
+  "file": "/Users/gergelybotond/Desktop/prog/hazi/App.cpp",
+  "output": "/Users/gergelybotond/Desktop/prog/hazi/cmake-build-debug/CMakeFiles/graphics.dir/App.cpp.o"
+},
+{
+  "directory": "/Users/gergelybotond/Desktop/prog/hazi/cmake-build-debug",
+  "command": "/usr/bin/c++ -I/opt/homebrew/include -I/opt/homebrew/include/SDL2 -isystem /opt/homebrew/Cellar/sdl2/2.32.10/include/SDL2 -g -std=gnu++17 -arch arm64 -fcolor-diagnostics -o CMakeFiles/test_graphics.dir/main.cpp.o -c /Users/gergelybotond/Desktop/prog/hazi/main.cpp",
+  "file": "/Users/gergelybotond/Desktop/prog/hazi/main.cpp",
+  "output": "/Users/gergelybotond/Desktop/prog/hazi/cmake-build-debug/CMakeFiles/test_graphics.dir/main.cpp.o"
+},
+{
+  "directory": "/Users/gergelybotond/Desktop/prog/hazi/cmake-build-debug",
+  "command": "/usr/bin/c++ -I/opt/homebrew/include -I/opt/homebrew/include/SDL2 -isystem /opt/homebrew/Cellar/sdl2/2.32.10/include/SDL2 -g -std=gnu++17 -arch arm64 -fcolor-diagnostics -o CMakeFiles/test_graphics.dir/Widgets.cpp.o -c /Users/gergelybotond/Desktop/prog/hazi/Widgets.cpp",
+  "file": "/Users/gergelybotond/Desktop/prog/hazi/Widgets.cpp",
+  "output": "/Users/gergelybotond/Desktop/prog/hazi/cmake-build-debug/CMakeFiles/test_graphics.dir/Widgets.cpp.o"
+},
+{
+  "directory": "/Users/gergelybotond/Desktop/prog/hazi/cmake-build-debug",
+  "command": "/usr/bin/c++ -I/opt/homebrew/include -I/opt/homebrew/include/SDL2 -isystem /opt/homebrew/Cellar/sdl2/2.32.10/include/SDL2 -g -std=gnu++17 -arch arm64 -fcolor-diagnostics -o CMakeFiles/test_graphics.dir/TextEdit.cpp.o -c /Users/gergelybotond/Desktop/prog/hazi/TextEdit.cpp",
+  "file": "/Users/gergelybotond/Desktop/prog/hazi/TextEdit.cpp",
+  "output": "/Users/gergelybotond/Desktop/prog/hazi/cmake-build-debug/CMakeFiles/test_graphics.dir/TextEdit.cpp.o"
+},
+{
+  "directory": "/Users/gergelybotond/Desktop/prog/hazi/cmake-build-debug",
+  "command": "/usr/bin/c++ -I/opt/homebrew/include -I/opt/homebrew/include/SDL2 -isystem /opt/homebrew/Cellar/sdl2/2.32.10/include/SDL2 -g -std=gnu++17 -arch arm64 -fcolor-diagnostics -o CMakeFiles/test_graphics.dir/Application.cpp.o -c /Users/gergelybotond/Desktop/prog/hazi/Application.cpp",
+  "file": "/Users/gergelybotond/Desktop/prog/hazi/Application.cpp",
+  "output": "/Users/gergelybotond/Desktop/prog/hazi/cmake-build-debug/CMakeFiles/test_graphics.dir/Application.cpp.o"
+},
+{
+  "directory": "/Users/gergelybotond/Desktop/prog/hazi/cmake-build-debug",
+  "command": "/usr/bin/c++ -I/opt/homebrew/include -I/opt/homebrew/include/SDL2 -isystem /opt/homebrew/Cellar/sdl2/2.32.10/include/SDL2 -g -std=gnu++17 -arch arm64 -fcolor-diagnostics -o CMakeFiles/test_graphics.dir/examplecheckbox.cpp.o -c /Users/gergelybotond/Desktop/prog/hazi/examplecheckbox.cpp",
+  "file": "/Users/gergelybotond/Desktop/prog/hazi/examplecheckbox.cpp",
+  "output": "/Users/gergelybotond/Desktop/prog/hazi/cmake-build-debug/CMakeFiles/test_graphics.dir/examplecheckbox.cpp.o"
+},
+{
+  "directory": "/Users/gergelybotond/Desktop/prog/hazi/cmake-build-debug",
+  "command": "/usr/bin/c++ -I/opt/homebrew/include -I/opt/homebrew/include/SDL2 -isystem /opt/homebrew/Cellar/sdl2/2.32.10/include/SDL2 -g -std=gnu++17 -arch arm64 -fcolor-diagnostics -o CMakeFiles/test_graphics.dir/JatekMester.cpp.o -c /Users/gergelybotond/Desktop/prog/hazi/JatekMester.cpp",
+  "file": "/Users/gergelybotond/Desktop/prog/hazi/JatekMester.cpp",
+  "output": "/Users/gergelybotond/Desktop/prog/hazi/cmake-build-debug/CMakeFiles/test_graphics.dir/JatekMester.cpp.o"
+}
+]
